@@ -46,7 +46,7 @@ export const t = {
     disclaimer: {
       title: "Terms of use",
       header: "Disclaimer",
-      firstSection: `<a href="https://healthygenerations.ca/" target="_blank" rel="noopener noreferrer">Healthy Generations Foundation</a> has provided an unrestricted grant to support the development of <em>hyperbili</em>.`,
+      firstSection: `<a href="https://www.canadahelps.org/en/charities/healthy-generations/" target="_blank" rel="noopener noreferrer">Healthy Generations Foundation</a> has provided an unrestricted grant to support the development of <em>hyperbili</em>.`,
       secondSection:
         "The Board of Healthy Generations has not conducted an in-depth scientific review of <em>hyperbili</em> and acknowledges and agrees that this tool will be used only as a reference aid, and that the information contained in the product is not intended to be (nor should it be used as) a substitute for the exercise of professional judgment.",
       thirdSection: `<em>hyperbili</em> is intended for use by healthcare professionals and is not designed for use by patients or families. In view of the possibility of human error or changes in medical science, the User should confirm the information in the product through independent sources. This product is provided without warranties of any kind, express or implied, and the authors disclaim any liability, loss, or damage caused by it or its content.`,
@@ -185,7 +185,7 @@ export const t = {
           tcbCutoff: "TcB meets serum-confirmation criteria",
           deltaTSBPreviousPhoto:
             "Prior phototherapy; screening ΔTSB category does not apply",
-          warning: "Within 90 µmol/L of phototherapy threshold",
+          warning: "ΔTSB within follow-up threshold",
           routine: "Greater than 90 µmol/L from phototherapy threshold",
           notApplicable: "ΔTSB follow-up guidance not applicable",
         },
@@ -498,7 +498,7 @@ export const t = {
     disclaimer: {
       title: "Conditions d'utilisation",
       header: "Avis de non-responsabilité",
-      firstSection: `<a href="https://generationsensante.ca/" target="_blank" rel="noopener noreferrer">La Fondation Générations en santé</a>, qui fait partie de la Société canadienne de pédiatrie (SCP), a versé une bourse d’éducation sans restrictions pour financer l’élaboration d’hyperbili.`,
+      firstSection: `<a href="https://www.canadahelps.org/en/charities/healthy-generations/" target="_blank" rel="noopener noreferrer">La Fondation Générations en santé</a>, qui fait partie de la Société canadienne de pédiatrie (SCP), a versé une bourse d’éducation sans restrictions pour financer l’élaboration d’hyperbili.`,
       secondSection: `Le conseil d’administration de Générations en santé n’a pas procédé à une analyse scientifique approfondie d’hyperbili. Il reconnaît et accepte que cet outil sera utilisé seulement comme référence et que l’information qu’il contient n’est pas conçue (ni ne devrait l’être) pour remplacer le jugement professionnel.`,
       thirdSection: `<em>hyperbili</em> est destiné aux professionnels de la santé; il n’est pas conçu pour être utilisé par les patients ou les familles. Étant donné la possibilité d’erreur humaine ou d’évolution de la médecine, l’utilisateur doit confirmer l’information contenue dans l’outil auprès de sources indépendantes. Ce produit est fourni sans garanties quelles qu’elles soient, explicites ou implicites, et les auteurs déclinent toute responsabilité, toutes pertes ou tous dommages dont l’outil ou son contenu serait responsable.`,
       fourthSection: `En continuant d’utiliser ce produit, vous indiquez que vous en acceptez les modalités.`,
@@ -642,7 +642,7 @@ export const t = {
           tcbCutoff: "La BTc répond aux critères de confirmation sérique",
           deltaTSBPreviousPhoto:
             "Photothérapie antérieure; la catégorie de dépistage ΔBST ne s’applique pas",
-          warning: "À moins de 90 µmol/L du seuil de photothérapie",
+          warning: "ΔBST dans le seuil de suivi",
           routine:
             "Supérieur à 90 µmol/L par rapport au seuil de photothérapie",
           notApplicable:
