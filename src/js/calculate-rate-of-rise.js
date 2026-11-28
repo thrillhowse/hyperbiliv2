@@ -37,6 +37,9 @@ export const calculateRateOfRise = (dataAnalysis) => {
       biliDiff = latestRow.tsb - secondLatestRow.tsb;
     }
 
+    // Set flag if the rate of rise is based on mixed TcB/TSB values
+    let mixedValues = false;
+
     // if either data point is NOT a tsb
     if (!latestRow.tsb || !secondLatestRow.tsb) {
       let onlyTcB = false;
@@ -55,6 +58,7 @@ export const calculateRateOfRise = (dataAnalysis) => {
         // then use tcb to calculate the bili difference
         biliDiff = latestRow.tcb - secondLatestRow.tcb;
       } else {
+        mixedValues = true;
         // otherwise use tsb to calculate the bili difference
         if (latestRow.tsb) {
           biliDiff = latestRow.tsb - secondLatestRow.tcb;
@@ -70,7 +74,7 @@ export const calculateRateOfRise = (dataAnalysis) => {
 
     // Insert the rate of rise into the ror array at the start
     ror.unshift(rateOfRise);
-    rorMixed.unshift(!latestRow.tsb || !secondLatestRow.tsb); // true if the rate of rise is based on mixed TcB/TSB values
+    rorMixed.unshift(mixedValues); // true if the rate of rise is based on mixed TcB/TSB values
   }
 
   dataAnalysis.ror = ror;
