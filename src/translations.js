@@ -266,6 +266,7 @@ export const t = {
     },
 
     graphs: {
+      shortWeek: "wk",
       exchangeLine: "Exchange Line",
       exchangeTitleNoRF:
         "Exchange transfusion thresholds for infants with no neurotoxicity risk factors",
@@ -331,7 +332,7 @@ export const t = {
     // Age Exceeds Threshold Warning Dialog
     ageExceedsThresholdWarning: {
       title: "Warning",
-      text1: "The patient's age is greater than or equal to 336 hours",
+      text1: "The patient's age is greater than 336 hours",
       text2:
         "The CPS threshold curves end at 336 hours (14 days). Measurements taken after 336 hours are outside the range of these curves. Such measurements may be partially or entirely outside the visible graph and are not supported by the statement. Please review the patient details, bili data and graph carefully and take caution when interpreting the results.",
     },
@@ -498,8 +499,8 @@ export const t = {
     disclaimer: {
       title: "Conditions d'utilisation",
       header: "Avis de non-responsabilité",
-      firstSection: `<a href="https://www.canadahelps.org/en/charities/healthy-generations/" target="_blank" rel="noopener noreferrer">La Fondation Générations en santé</a>, qui fait partie de la Société canadienne de pédiatrie (SCP), a versé une bourse d’éducation sans restrictions pour financer l’élaboration d’hyperbili.`,
-      secondSection: `Le conseil d’administration de Générations en santé n’a pas procédé à une analyse scientifique approfondie d’hyperbili. Il reconnaît et accepte que cet outil sera utilisé seulement comme référence et que l’information qu’il contient n’est pas conçue (ni ne devrait l’être) pour remplacer le jugement professionnel.`,
+      firstSection: `<a href="https://www.canadahelps.org/en/charities/healthy-generations/" target="_blank" rel="noopener noreferrer">La Fondation Générations en santé</a>, qui fait partie de la Société canadienne de pédiatrie (SCP), a versé une bourse d’éducation sans restrictions pour financer l’élaboration d’<em>hyperbili</em>.`,
+      secondSection: `Le conseil d’administration de Générations en santé n’a pas procédé à une analyse scientifique approfondie d’<em>hyperbili</em>. Il reconnaît et accepte que cet outil sera utilisé seulement comme référence et que l’information qu’il contient n’est pas conçue (ni ne devrait l’être) pour remplacer le jugement professionnel.`,
       thirdSection: `<em>hyperbili</em> est destiné aux professionnels de la santé; il n’est pas conçu pour être utilisé par les patients ou les familles. Étant donné la possibilité d’erreur humaine ou d’évolution de la médecine, l’utilisateur doit confirmer l’information contenue dans l’outil auprès de sources indépendantes. Ce produit est fourni sans garanties quelles qu’elles soient, explicites ou implicites, et les auteurs déclinent toute responsabilité, toutes pertes ou tous dommages dont l’outil ou son contenu serait responsable.`,
       fourthSection: `En continuant d’utiliser ce produit, vous indiquez que vous en acceptez les modalités.`,
       consentBtn: "Consentir et continuer",
@@ -616,7 +617,7 @@ export const t = {
       },
       biliData: {
         header: "Données sur la bilirubine",
-        latestResult: "Dernier résultats de la bilirubine",
+        latestResult: "Dernier résultat de la bilirubine",
         age: "Âge",
         tcb: "BTc",
         tsb: "BST",
@@ -726,6 +727,7 @@ export const t = {
     },
 
     graphs: {
+      shortWeek: "sem.",
       exchangeLine: "Seuils d’exsanguinotransfusion ",
       exchangeTitleNoRF:
         "Les seuils d’exsanguinotransfusion chez les nouveau-nés sans facteur de risque de neurotoxicité",
@@ -747,8 +749,8 @@ export const t = {
       text1:
         "Cette version inclut maintenant des traductions françaises et une interface utilisateur mise à jour.",
       text2:
-        "Veuillez examiner attentivement le résumé et les graphiques des résultats afin d'en assurer l'exactitude et d'assurer une prise en charge optimale du patient. Si vous constatez le moindre problème, veuillez nous contacter à l'adresse hyperbili@outlook.com. Merci!",
-      tip: "Conseil : l'hyperbili peut être installée sur votre téléphone.",
+        "Veuillez examiner attentivement le résumé et les graphiques des résultats afin d'en assurer l'exactitude et de favoriser une prise en charge optimale du patient. Si vous constatez le moindre problème, veuillez nous contacter à l'adresse hyperbili@outlook.com. Merci!",
+      tip: "Conseil : <em>hyperbili</em> peut être installée sur votre téléphone.",
       tipLink: "Voyez comment",
       okBtn: "J’ai compris",
     },
@@ -766,17 +768,17 @@ export const t = {
 
     // Bili Data Info
     biliDataInfo: {
-      header: "Détails des données Bili",
-      header1: "Date & Heure du test",
+      header: "Détails sur les données relatives à la bilirubine",
+      header1: "Date et heure du test",
       text1:
-        "Optionnel - si vous entrez à la fois la date et l'heure de naissance ainsi que la date et l'heure du test, l'âge en heures sera automatiquement calculé pour vous !",
-      header2: "Âge en heures",
+        "Facultatif - si vous avez inscrit à la fois la date et l'heure de naissance, de même que la date et l'heure du test, l'âge sera calculé automatiquement, en heures!",
+      header2: "Âge, en heures",
       text2:
-        "Si vous connaissez l'âge du test en heures, vous pouvez simplement le saisir ici.",
+        "Si vous connaissez l'âge du nouveau-né, en heures, au moment où le test a été effectué, vous pouvez simplement l'inscrire à cet endroit.",
       header3: "BTc",
-      text3: "Bilirubine transcutanée en µmol/L",
+      text3: "Bilirubine transcutanée, en µmol/L",
       header4: "BST",
-      text4: "Bilirubine sérique totale en µmol/L",
+      text4: "Bilirubine sérique totale, en µmol/L",
     },
 
     // RoR Dialog
@@ -793,7 +795,7 @@ export const t = {
     // Age Exceeds Threshold Warning Dialog
     ageExceedsThresholdWarning: {
       title: "Avertissement",
-      text1: "L'âge du patient est supérieur ou égal à 336 heures.",
+      text1: "L'âge du patient est supérieur à 336 heures.",
       text2:
         "Les courbes de seuil CPS s’arrêtent à 336 heures (14 jours). Les mesures effectuées après 336 heures se situent hors de la plage couverte par ces courbes. De telles mesures peuvent se trouver partiellement ou entièrement en dehors de la zone visible du graphique et ne sont pas prises en compte dans l’énoncé. Veuillez examiner attentivement les renseignements sur le patient, les données sur la bilirubine ainsi que le graphique, et faire preuve de prudence lors de l’interprétation des résultats.",
     },
@@ -807,9 +809,9 @@ export const t = {
 
     // CPS Guidelines
     cpsGuidelines: {
-      header1: "Énoncé de Principe de la SCP 2026",
+      header1: "Document de principes 2026 de la SCP",
       text1:
-        "Cet outil est fondé sur l’énoncé de principe de 2026 de la Société canadienne de pédiatrie intitulé « Directives de détection et de prise en charge de l’hyperbilirubinémie chez les nouveau-nés à terme et peu prématurés (à compter de 35 semaines d’âge gestationnel) »",
+        "Cet outil repose sur le document de principes 2026 de la Société canadienne de pédiatrie intitulé « Directives de détection et de prise en charge de l’hyperbilirubinémie chez les nouveau-nés à terme et peu prématurés (à compter de 35 semaines d’âge gestationnel) »",
     },
 
     error: {
@@ -910,8 +912,8 @@ export const t = {
     },
 
     print: {
-      dob: "Date de naissance",
-      hob: "Heure de naissance",
+      dob: "Date de naissance ",
+      hob: "Heure de naissance ",
       gestAge: "Âge gestationnel à la naissance",
       riskFactors: "Facteurs de risque de neurotoxicité",
       currentPhoto: "Photothérapie actuelle",

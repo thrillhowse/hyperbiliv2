@@ -66,7 +66,9 @@ export const graphBili = (data, lang) => {
     // Retrieve data based on risk factors or not
     if (!data.patient.riskFactors) {
       let chartInfo = {
-        label: corrGAstr + ` wk ${t[lang].graphs.exchangeLine}`,
+        label:
+          corrGAstr +
+          ` ${t[lang].graphs.shortWeek} ${t[lang].graphs.exchangeLine}`,
         annotation: [
           `${t[lang].graphs.exchangeLine}`,
           corrGAstr + " " + t[lang].dictionary.weeks,
@@ -100,7 +102,9 @@ export const graphBili = (data, lang) => {
       );
     } else if (data.patient.riskFactors) {
       let chartInfo = {
-        label: corrGAstr + ` wk ${t[lang].graphs.exchangeLine}`,
+        label:
+          corrGAstr +
+          ` ${t[lang].graphs.shortWeek} ${t[lang].graphs.exchangeLine}`,
         annotation: [
           `${t[lang].graphs.exchangeLine}`,
           corrGAstr + " " + t[lang].dictionary.weeks,
@@ -151,8 +155,9 @@ export const graphBili = (data, lang) => {
   // Retrieve data based on risk factors or not
   if (!data.patient.riskFactors) {
     let chartInfo = {
-      label: correctGAstr + ` wk ${t[lang].graphs.photoLine}`,
-      // label: data.patient.ga + ` wk ${t[lang].graphs.photoLine}`,
+      label:
+        correctGAstr +
+        ` ${t[lang].graphs.shortWeek} ${t[lang].graphs.photoLine}`,
       annotation: [
         `${t[lang].graphs.photoLine}`,
         correctGAstr + " " + t[lang].dictionary.weeks,
@@ -200,7 +205,8 @@ export const graphBili = (data, lang) => {
     }
 
     let chartInfo = {
-      label: corrGAstr + ` wk ${t[lang].graphs.photoLine}`,
+      label:
+        corrGAstr + ` ${t[lang].graphs.shortWeek} ${t[lang].graphs.photoLine}`,
       annotation: [
         `${t[lang].graphs.photoLine}`,
         corrGAstr + " " + t[lang].dictionary.weeks,
