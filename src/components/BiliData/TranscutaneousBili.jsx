@@ -1,10 +1,5 @@
-import { useState } from "react";
-import { useDialogModal } from "../../dialog/useDialogModal.js";
 import { useLanguage } from "../../context/LanguageContext.jsx";
 import { t } from "../../translations.js";
-
-// helpers
-import { closeOnBackdrop } from "../../dialog/closeOnBackdrop.js";
 
 export default function TranscutaneousBili({
   index,
@@ -13,11 +8,6 @@ export default function TranscutaneousBili({
   tcbErrorKey,
 }) {
   const { lang } = useLanguage();
-
-  const [showTcbDialog, setShowTcbDialog] = useState(false);
-  const tcbDialogRef = useDialogModal(showTcbDialog);
-
-  const dialogId = `tcbDialog-${index + 1}`;
 
   const handleTcbChange = (tcbInput) => {
     // Reset tcb for this entry and clear any existing errors
@@ -85,38 +75,12 @@ export default function TranscutaneousBili({
   };
 
   return (
-    <div className="entry-input-item">
+    <div className="entry-input-item" data-field="tcb">
       <div className="input-label">
         <label htmlFor={`tcb${index + 1}`} className="input-label-text">
           <span className="lucide--flashlight container-icon"></span>
           {t[lang].biliData.tcb}
         </label>
-        <button
-          type="button"
-          id={`infoBubbleTcb${index + 1}`}
-          className="info-trigger"
-          aria-label={t[lang].biliData.tcb}
-          aria-haspopup="dialog"
-          aria-controls={dialogId}
-          onClick={() => setShowTcbDialog(true)}
-        >
-          <span className="lucide--info info-dialog-btn" aria-hidden="true" />
-        </button>
-        <dialog
-          id={dialogId}
-          ref={tcbDialogRef}
-          onCancel={() => setShowTcbDialog(false)}
-          onClick={(e) => closeOnBackdrop(e, () => setShowTcbDialog(false))}
-        >
-          <p className="dialog-title">{t[lang].biliData.tcbDialogTitle}</p>
-          <p className="dialog-text">{t[lang].biliData.tcbDialogText}</p>
-          <button
-            className="close-dialog-btn"
-            onClick={() => setShowTcbDialog(false)}
-          >
-            {t[lang].buttons.close}
-          </button>
-        </dialog>
       </div>
       <input
         type="number"

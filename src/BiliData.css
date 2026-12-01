@@ -179,22 +179,87 @@
   margin: 0;
 }
 
-/* Phones: each measurement is one row, label left and box right */
+/* Each measurement has a label column and an info-button column.
+   Visual placement leaves the input-first DOM/tab order intact. */
+.entry-input-group-row {
+  grid-template-columns: repeat(3, minmax(0, 1fr) auto);
+  column-gap: 0.5rem;
+  row-gap: 0.5rem;
+  align-items: center;
+}
+
+/* Let labels, inputs and errors participate in the parent grid. */
+.entry-input-group-row > .entry-input-item {
+  display: contents;
+}
+
+.entry-input-group-row [data-field="ageInHours"] {
+  --field-column: 1;
+  --field-row: 1;
+}
+
+.entry-input-group-row [data-field="tcb"] {
+  --field-column: 3;
+  --field-row: 1;
+}
+
+.entry-input-group-row [data-field="tsb"] {
+  --field-column: 5;
+  --field-row: 1;
+}
+
+.entry-input-group-row .input-label {
+  grid-column: var(--field-column);
+  grid-row: var(--field-row);
+  min-width: 0;
+}
+
+.entry-input-group-row > .info-trigger {
+  grid-column: calc(var(--field-column) + 1);
+  grid-row: var(--field-row);
+  justify-self: start;
+}
+
+.entry-input-group-row .entry-input-item > input {
+  grid-column: var(--field-column) / span 2;
+  grid-row: calc(var(--field-row) + 1);
+  min-width: 0;
+}
+
+.entry-input-group-row .input-error-text {
+  grid-column: var(--field-column) / span 2;
+  grid-row: calc(var(--field-row) + 2);
+}
+
+/* Phones: label | info | input, with errors underneath. */
 @media screen and (max-width: 639.98px) {
   .entry-input-group-row {
-    gap: 0.75rem;
+    grid-template-columns: minmax(0, 1fr) auto 6.5rem;
   }
 
-  .entry-input-group-row .entry-input-item {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 6.5rem;
-    align-items: center;
-    column-gap: 0.75rem;
-    row-gap: 0.375rem;
+  .entry-input-group-row [data-field="ageInHours"] {
+    --field-column: 1;
+    --field-row: 1;
+  }
+
+  .entry-input-group-row [data-field="tcb"] {
+    --field-column: 1;
+    --field-row: 3;
+  }
+
+  .entry-input-group-row [data-field="tsb"] {
+    --field-column: 1;
+    --field-row: 5;
+  }
+
+  .entry-input-group-row .entry-input-item > input {
+    grid-column: 3;
+    grid-row: var(--field-row);
   }
 
   .entry-input-group-row .input-error-text {
     grid-column: 1 / -1;
+    grid-row: calc(var(--field-row) + 1);
   }
 }
 
@@ -204,9 +269,6 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .entry-input-group-row {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
 }
 
 /* ------------------------------------------------------------------

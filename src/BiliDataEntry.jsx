@@ -7,6 +7,7 @@ import HourOfTest from "./components/BiliData/HourOfTest.jsx";
 import AgeInHours from "./components/BiliData/AgeInHours.jsx";
 import TranscutaneousBili from "./components/BiliData/TranscutaneousBili.jsx";
 import TotalSerumBili from "./components/BiliData/TotalSerumBili.jsx";
+import FieldInfo from "./components/BiliData/FieldInfo.jsx";
 
 export default function BiliDataEntry({
   index,
@@ -96,6 +97,12 @@ export default function BiliDataEntry({
             setBiliData={setBiliData}
             tsbErrorKey={entry.errors?.tsb ?? null}
           />
+
+          {/* Field info buttons for each input field */}
+          {/* Placed after inputs to avoid tabbing issues */}
+          <FieldInfo inputName="ageInHours" index={index} />
+          <FieldInfo inputName="tcb" index={index} />
+          <FieldInfo inputName="tsb" index={index} />
         </div>
       </div>
     </div>

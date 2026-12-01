@@ -1,10 +1,5 @@
-import { useState } from "react";
-import { useDialogModal } from "../../dialog/useDialogModal.js";
 import { useLanguage } from "../../context/LanguageContext.jsx";
 import { t } from "../../translations.js";
-
-// helpers
-import { closeOnBackdrop } from "../../dialog/closeOnBackdrop.js";
 
 export default function AgeInHours({
   index,
@@ -13,11 +8,6 @@ export default function AgeInHours({
   ageInHoursErrorKey,
 }) {
   const { lang } = useLanguage();
-
-  const [showAgeDialog, setShowAgeDialog] = useState(false);
-  const ageDialogRef = useDialogModal(showAgeDialog);
-
-  const dialogId = `ageInHoursDialog-${index + 1}`;
 
   const handleAgeChange = (ageInput) => {
     // If user changes age in hours input, then need to erase the date of test and hour of test for this entry
@@ -91,45 +81,12 @@ export default function AgeInHours({
   };
 
   return (
-    <div className="entry-input-item">
+    <div className="entry-input-item" data-field="ageInHours">
       <div className="input-label">
         <label htmlFor={`ageInHours${index + 1}`} className="input-label-text">
           <span className="lucide--hourglass container-icon"></span>
           {t[lang].biliData.ageInHours}
         </label>
-        <button
-          type="button"
-          id={`infoBubbleAgeInHours${index + 1}`}
-          className="info-trigger"
-          aria-label={t[lang].biliData.ageInHours}
-          aria-haspopup="dialog"
-          aria-controls={dialogId}
-          onClick={() => setShowAgeDialog(true)}
-        >
-          <span className="lucide--info info-dialog-btn" aria-hidden="true" />
-        </button>
-        <dialog
-          id={dialogId}
-          ref={ageDialogRef}
-          onCancel={() => setShowAgeDialog(false)}
-          onClick={(e) => closeOnBackdrop(e, () => setShowAgeDialog(false))}
-        >
-          <p className="dialog-title">
-            {t[lang].biliData.ageInHoursDialogTitle}
-          </p>
-          <p className="dialog-text">
-            {t[lang].biliData.ageInHoursDialogText1}
-          </p>
-          <p className="dialog-text">
-            {t[lang].biliData.ageInHoursDialogText2}
-          </p>
-          <button
-            className="close-dialog-btn"
-            onClick={() => setShowAgeDialog(false)}
-          >
-            {t[lang].buttons.close}
-          </button>
-        </dialog>
       </div>
       <input
         type="number"
