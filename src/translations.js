@@ -49,7 +49,7 @@ export const t = {
       firstSection: `<a href="https://www.canadahelps.org/en/charities/healthy-generations/" target="_blank" rel="noopener noreferrer">Healthy Generations Foundation</a> has provided an unrestricted grant to support the development of <em>hyperbili</em>.`,
       secondSection:
         "The Board of Healthy Generations has not conducted an in-depth scientific review of <em>hyperbili</em> and acknowledges and agrees that this tool will be used only as a reference aid, and that the information contained in the product is not intended to be (nor should it be used as) a substitute for the exercise of professional judgment.",
-      thirdSection: `<em>hyperbili</em> is intended for use by healthcare professionals and is not designed for use by patients or families. In view of the possibility of human error or changes in medical science, the User should confirm the information in the product through independent sources. This product is provided without warranties of any kind, express or implied, and the authors disclaim any liability, loss, or damage caused by it or its content.`,
+      thirdSection: `<em>hyperbili</em> is intended for use by Canadian healthcare professionals and is not designed for use by patients or families. In view of the possibility of human error or changes in medical science, the User should confirm the information in the product through independent sources. This product is provided without warranties of any kind, express or implied, and the authors disclaim any liability, loss, or damage caused by it or its content.`,
       fourthSection:
         "By continuing to use this product, you have indicated your acceptance of these terms.",
       consentBtn: "Consent & Continue",
