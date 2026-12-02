@@ -1,9 +1,9 @@
-import '../css/pages.css';
-import { useState } from 'react';
-import Header from '../Header.jsx';
-import Infobar from '../Infobar.jsx';
-import { useLanguage } from '../context/LanguageContext.jsx';
-import { t } from '../translations.js';
+import "../css/pages.css";
+import { useState } from "react";
+import Header from "../Header.jsx";
+import Infobar from "../Infobar.jsx";
+import { useLanguage } from "../context/LanguageContext.jsx";
+import { t } from "../translations.js";
 
 export default function Disclaimer() {
   const { lang } = useLanguage();
@@ -46,7 +46,12 @@ export default function Disclaimer() {
 
           <div className="consent-text-container">
             <span className="lucide--triangle-alert caution"></span>
-            <p className="consent-text">{t[lang].disclaimer.thirdSection}</p>
+            <p
+              dangerouslySetInnerHTML={{
+                __html: t[lang].disclaimer.thirdSection,
+              }}
+              className="consent-text"
+            ></p>
           </div>
 
           <div className="affirm-consent-text-container">
