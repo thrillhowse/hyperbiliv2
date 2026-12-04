@@ -97,6 +97,7 @@ export default function AgeInHours({
         step="1"
         value={ageInHours}
         onChange={(e) => handleAgeChange(e.target)}
+        onWheel={(e) => e.currentTarget.blur()}
       />
       {ageInHoursErrorKey && (
         <p className="input-error-text">{t[lang].error[ageInHoursErrorKey]}</p>

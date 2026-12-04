@@ -91,6 +91,7 @@ export default function TranscutaneousBili({
         step="1"
         value={tcb}
         onChange={(e) => handleTcbChange(e.target)}
+        onWheel={(e) => e.currentTarget.blur()}
       />
       {tcbErrorKey && (
         <p className="input-error-text">{t[lang].error[tcbErrorKey]}</p>

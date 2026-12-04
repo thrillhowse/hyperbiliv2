@@ -91,6 +91,7 @@ export default function TotalSerumBili({
         step="1"
         value={tsb}
         onChange={(e) => handleTsbChange(e.target)}
+        onWheel={(e) => e.currentTarget.blur()}
       />
       {tsbErrorKey && (
         <p className="input-error-text">{t[lang].error[tsbErrorKey]}</p>
