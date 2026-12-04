@@ -49,6 +49,10 @@ export const copyDataBtn = (data, dob, hob) => {
       const plainText = stripHtmlTags(bili.result);
       str += `${plainText}`;
     }
+    // Nov 2026: add check for age > 336 hours
+    if (!bili.result && bili.ageInHours > 336) {
+      str += `Measurement taken after 336 hours (14 days)<br>`;
+    }
     str += `<br><br>`;
     i++;
   });
